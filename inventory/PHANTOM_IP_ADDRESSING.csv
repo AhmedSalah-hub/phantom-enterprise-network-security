@@ -1,0 +1,77 @@
+Device_Name,Interface,IP_Address,Subnet_Mask_Prefix,Network_Address,Usable_Host_Range,Broadcast_Address,Default_Gateway,Subnet_Purpose,Connected_Device
+R1,GigabitEthernet0/0/1,10.10.10.25,255.255.255.248 (/29),10.10.10.24,10.10.10.25 - 10.10.10.30,10.10.10.31,N/A (L3 Gateway/Transit),"R1 CLI Views LAN (PC0, S11)",S11 (GigabitEthernet0/1)
+R1,Serial0/1/0,10.10.10.113,255.255.255.252 (/30),10.10.10.112,10.10.10.113 - 10.10.10.114,10.10.10.115,N/A (L3 Gateway/Transit),Serial Transit R1 <-> R10,R10 (Serial0/1/0)
+R2,GigabitEthernet0/0/0,10.10.10.33,255.255.255.248 (/29),10.10.10.32,10.10.10.33 - 10.10.10.38,10.10.10.39,N/A (L3 Gateway/Transit),"R2 IPsec VPN Edge LAN (PC1, S5)",S5 (GigabitEthernet0/1)
+R2,Serial0/1/0,10.10.10.117,255.255.255.252 (/30),10.10.10.116,10.10.10.117 - 10.10.10.118,10.10.10.119,N/A (L3 Gateway/Transit),Serial Transit R2 <-> R10,R10 (Serial0/1/1)
+R3,GigabitEthernet0/0/0,10.10.10.17,255.255.255.248 (/29),10.10.10.16,10.10.10.17 - 10.10.10.22,10.10.10.23,N/A (L3 Gateway/Transit),R3 AAA / Syslog / NTP Server LAN,S4 (GigabitEthernet0/1)
+R3,Serial0/1/0,10.10.10.142,255.255.255.252 (/30),10.10.10.140,10.10.10.141 - 10.10.10.142,10.10.10.143,N/A (L3 Gateway/Transit),Serial Transit R3 <-> R9,R9 (Serial0/1/1)
+R4,GigabitEthernet0/0/0,10.10.10.41,255.255.255.248 (/29),10.10.10.40,10.10.10.41 - 10.10.10.46,10.10.10.47,N/A (L3 Gateway/Transit),"R4 IPS LAN (PC2, S3)",S3 (GigabitEthernet0/1)
+R4,Serial0/1/1,10.10.10.146,255.255.255.252 (/30),10.10.10.144,10.10.10.145 - 10.10.10.146,10.10.10.147,N/A (L3 Gateway/Transit),Serial Transit R4 <-> R9,R9 (Serial0/2/0)
+R5,GigabitEthernet0/0/0.10,10.10.10.97,255.255.255.248 (/29),10.10.10.96,10.10.10.97 - 10.10.10.102,10.10.10.103,N/A (L3 Gateway/Transit),R5 / S1 VLAN 10 USERS_10 (PC3),S2 (GigabitEthernet0/1)
+R5,GigabitEthernet0/0/0.20,10.10.10.105,255.255.255.248 (/29),10.10.10.104,10.10.10.105 - 10.10.10.110,10.10.10.111,N/A (L3 Gateway/Transit),R5 / S6 VLAN 20 USERS_20 (PC4),S2 (GigabitEthernet0/1)
+R5,GigabitEthernet0/0/0.30,10.10.10.89,255.255.255.248 (/29),10.10.10.88,10.10.10.89 - 10.10.10.94,10.10.10.95,N/A (L3 Gateway/Transit),R5 / S1 / S2 / S6 VLAN 30 Management,S2 (GigabitEthernet0/1)
+R5,GigabitEthernet0/0/1,10.10.10.150,255.255.255.252 (/30),10.10.10.148,10.10.10.149 - 10.10.10.150,10.10.10.151,N/A (L3 Gateway/Transit),Ethernet Transit R5 <-> R9,R9 (GigabitEthernet0/0/0)
+R6,GigabitEthernet0/0/0,10.10.10.65,255.255.255.248 (/29),10.10.10.64,10.10.10.65 - 10.10.10.70,10.10.10.71,N/A (L3 Gateway/Transit),"R6 ZPF DMZ Segment (SRV-WEB, S7)",S7 (GigabitEthernet0/1)
+R6,GigabitEthernet0/0/1,10.10.10.73,255.255.255.248 (/29),10.10.10.72,10.10.10.73 - 10.10.10.78,10.10.10.79,N/A (L3 Gateway/Transit),"R6 ZPF Inside LAN (PC5, S8)",S8 (GigabitEthernet0/1)
+R6,Serial0/1/0,10.10.10.158,255.255.255.252 (/30),10.10.10.156,10.10.10.157 - 10.10.10.158,10.10.10.159,N/A (L3 Gateway/Transit),Serial Transit R6 <-> R8,R8 (Serial0/1/0)
+R7,GigabitEthernet0/0/1,10.10.10.1,255.255.255.240 (/28),10.10.10.0,10.10.10.1 - 10.10.10.14,10.10.10.15,N/A (L3 Gateway/Transit),"R7 ACL / IPv6 LAN (PC6-PC10, S9)",S9 (GigabitEthernet0/1)
+R7,GigabitEthernet0/0/1,2001:DB8:7:1::1,/64,2001:db8:7:1::,2001:db8:7:1::1 - 2001:db8:7:1:ffff:ffff:ffff:ffff,N/A (IPv6),N/A (IPv6 Gateway),R7 LAN IPv6 Prefix (PC6-PC10),S9 (GigabitEthernet0/1)
+R7,Serial0/1/0,10.10.10.162,255.255.255.252 (/30),10.10.10.160,10.10.10.161 - 10.10.10.162,10.10.10.163,N/A (L3 Gateway/Transit),Serial Transit R7 <-> R8,R8 (Serial0/1/1)
+R8,Serial0/1/0,10.10.10.157,255.255.255.252 (/30),10.10.10.156,10.10.10.157 - 10.10.10.158,10.10.10.159,N/A (L3 Gateway/Transit),Serial Transit R6 <-> R8,R6 (Serial0/1/0)
+R8,Serial0/1/1,10.10.10.161,255.255.255.252 (/30),10.10.10.160,10.10.10.161 - 10.10.10.162,10.10.10.163,N/A (L3 Gateway/Transit),Serial Transit R7 <-> R8,R7 (Serial0/1/0)
+R8,Serial0/2/0,10.10.10.134,255.255.255.252 (/30),10.10.10.132,10.10.10.133 - 10.10.10.134,10.10.10.135,N/A (L3 Gateway/Transit),Serial Transit R8 <-> R12,R12 (Serial0/2/0)
+R8,Serial0/2/1,10.10.10.138,255.255.255.252 (/30),10.10.10.136,10.10.10.137 - 10.10.10.138,10.10.10.139,N/A (L3 Gateway/Transit),Serial Transit R8 <-> R9,R9 (Serial0/2/1)
+R9,GigabitEthernet0/0/0,10.10.10.149,255.255.255.252 (/30),10.10.10.148,10.10.10.149 - 10.10.10.150,10.10.10.151,N/A (L3 Gateway/Transit),Ethernet Transit R5 <-> R9,R5 (GigabitEthernet0/0/1)
+R9,GigabitEthernet0/0/1,10.10.10.153,255.255.255.252 (/30),10.10.10.152,10.10.10.153 - 10.10.10.154,10.10.10.155,N/A (L3 Gateway/Transit),Ethernet Transit R9 <-> ASA Outside,ASA (GigabitEthernet1/3)
+R9,Serial0/1/0,10.10.10.122,255.255.255.252 (/30),10.10.10.120,10.10.10.121 - 10.10.10.122,10.10.10.123,N/A (L3 Gateway/Transit),Serial Transit R9 <-> R10,R10 (Serial0/2/0)
+R9,Serial0/1/1,10.10.10.141,255.255.255.252 (/30),10.10.10.140,10.10.10.141 - 10.10.10.142,10.10.10.143,N/A (L3 Gateway/Transit),Serial Transit R3 <-> R9,R3 (Serial0/1/0)
+R9,Serial0/2/0,10.10.10.145,255.255.255.252 (/30),10.10.10.144,10.10.10.145 - 10.10.10.146,10.10.10.147,N/A (L3 Gateway/Transit),Serial Transit R4 <-> R9,R4 (Serial0/1/1)
+R9,Serial0/2/1,10.10.10.137,255.255.255.252 (/30),10.10.10.136,10.10.10.137 - 10.10.10.138,10.10.10.139,N/A (L3 Gateway/Transit),Serial Transit R8 <-> R9,R8 (Serial0/2/1)
+R10,Serial0/1/0,10.10.10.114,255.255.255.252 (/30),10.10.10.112,10.10.10.113 - 10.10.10.114,10.10.10.115,N/A (L3 Gateway/Transit),Serial Transit R1 <-> R10,R1 (Serial0/1/0)
+R10,Serial0/1/1,10.10.10.118,255.255.255.252 (/30),10.10.10.116,10.10.10.117 - 10.10.10.118,10.10.10.119,N/A (L3 Gateway/Transit),Serial Transit R2 <-> R10,R2 (Serial0/1/0)
+R10,Serial0/2/0,10.10.10.121,255.255.255.252 (/30),10.10.10.120,10.10.10.121 - 10.10.10.122,10.10.10.123,N/A (L3 Gateway/Transit),Serial Transit R9 <-> R10,R9 (Serial0/1/0)
+R10,Serial0/2/1,10.10.10.125,255.255.255.252 (/30),10.10.10.124,10.10.10.125 - 10.10.10.126,10.10.10.127,N/A (L3 Gateway/Transit),Serial Transit R10 <-> R12,R12 (Serial0/1/0)
+R11,GigabitEthernet0/0/0,10.10.10.81,255.255.255.248 (/29),10.10.10.80,10.10.10.81 - 10.10.10.86,10.10.10.87,N/A (L3 Gateway/Transit),"R11 IPsec VPN Edge LAN (PC11, S10)",S10 (GigabitEthernet0/1)
+R11,Serial0/1/0,10.10.10.130,255.255.255.252 (/30),10.10.10.128,10.10.10.129 - 10.10.10.130,10.10.10.131,N/A (L3 Gateway/Transit),Serial Transit R11 <-> R12,R12 (Serial0/1/1)
+R12,Serial0/1/0,10.10.10.126,255.255.255.252 (/30),10.10.10.124,10.10.10.125 - 10.10.10.126,10.10.10.127,N/A (L3 Gateway/Transit),Serial Transit R10 <-> R12,R10 (Serial0/2/1)
+R12,Serial0/1/1,10.10.10.129,255.255.255.252 (/30),10.10.10.128,10.10.10.129 - 10.10.10.130,10.10.10.131,N/A (L3 Gateway/Transit),Serial Transit R11 <-> R12,R11 (Serial0/1/0)
+R12,Serial0/2/0,10.10.10.133,255.255.255.252 (/30),10.10.10.132,10.10.10.133 - 10.10.10.134,10.10.10.135,N/A (L3 Gateway/Transit),Serial Transit R8 <-> R12,R8 (Serial0/2/0)
+PC0,FastEthernet0,10.10.10.27,255.255.255.248 (/29),10.10.10.24,10.10.10.25 - 10.10.10.30,10.10.10.31,10.10.10.25,"R1 CLI Views LAN (PC0, S11)",S11 (FastEthernet0/1)
+PC1,FastEthernet0,10.10.10.35,255.255.255.248 (/29),10.10.10.32,10.10.10.33 - 10.10.10.38,10.10.10.39,10.10.10.33,"R2 IPsec VPN Edge LAN (PC1, S5)",S5 (FastEthernet0/1)
+PC2,FastEthernet0,10.10.10.43,255.255.255.248 (/29),10.10.10.40,10.10.10.41 - 10.10.10.46,10.10.10.47,10.10.10.41,"R4 IPS LAN (PC2, S3)",S3 (FastEthernet0/1)
+PC3,FastEthernet0,10.10.10.98,255.255.255.248 (/29),10.10.10.96,10.10.10.97 - 10.10.10.102,10.10.10.103,10.10.10.97,R5 / S1 VLAN 10 USERS_10 (PC3),S1 (FastEthernet0/1)
+PC4,FastEthernet0,10.10.10.106,255.255.255.248 (/29),10.10.10.104,10.10.10.105 - 10.10.10.110,10.10.10.111,10.10.10.105,R5 / S6 VLAN 20 USERS_20 (PC4),S6 (FastEthernet0/1)
+PC5,FastEthernet0,10.10.10.75,255.255.255.248 (/29),10.10.10.72,10.10.10.73 - 10.10.10.78,10.10.10.79,10.10.10.73,"R6 ZPF Inside LAN (PC5, S8)",S8 (FastEthernet0/1)
+PC6,FastEthernet0,10.10.10.2,255.255.255.240 (/28),10.10.10.0,10.10.10.1 - 10.10.10.14,10.10.10.15,10.10.10.1,"R7 ACL / IPv6 LAN (PC6-PC10, S9)",S9 (FastEthernet0/1)
+PC6,FastEthernet0,2001:DB8:7:1::2,/64,2001:db8:7:1::,2001:db8:7:1::1 - 2001:db8:7:1:ffff:ffff:ffff:ffff,N/A (IPv6),2001:DB8:7:1::1,R7 LAN IPv6 Prefix (PC6-PC10),S9 (FastEthernet0/1)
+PC7,FastEthernet0,10.10.10.3,255.255.255.240 (/28),10.10.10.0,10.10.10.1 - 10.10.10.14,10.10.10.15,10.10.10.1,"R7 ACL / IPv6 LAN (PC6-PC10, S9)",S9 (FastEthernet0/2)
+PC7,FastEthernet0,2001:DB8:7:1::3,/64,2001:db8:7:1::,2001:db8:7:1::1 - 2001:db8:7:1:ffff:ffff:ffff:ffff,N/A (IPv6),2001:DB8:7:1::1,R7 LAN IPv6 Prefix (PC6-PC10),S9 (FastEthernet0/2)
+PC8,FastEthernet0,10.10.10.4,255.255.255.240 (/28),10.10.10.0,10.10.10.1 - 10.10.10.14,10.10.10.15,10.10.10.1,"R7 ACL / IPv6 LAN (PC6-PC10, S9)",S9 (FastEthernet0/3)
+PC8,FastEthernet0,2001:DB8:7:1::4,/64,2001:db8:7:1::,2001:db8:7:1::1 - 2001:db8:7:1:ffff:ffff:ffff:ffff,N/A (IPv6),2001:DB8:7:1::1,R7 LAN IPv6 Prefix (PC6-PC10),S9 (FastEthernet0/3)
+PC9,FastEthernet0,10.10.10.5,255.255.255.240 (/28),10.10.10.0,10.10.10.1 - 10.10.10.14,10.10.10.15,10.10.10.1,"R7 ACL / IPv6 LAN (PC6-PC10, S9)",S9 (FastEthernet0/4)
+PC9,FastEthernet0,2001:DB8:7:1::5,/64,2001:db8:7:1::,2001:db8:7:1::1 - 2001:db8:7:1:ffff:ffff:ffff:ffff,N/A (IPv6),2001:DB8:7:1::1,R7 LAN IPv6 Prefix (PC6-PC10),S9 (FastEthernet0/4)
+PC10,FastEthernet0,10.10.10.6,255.255.255.240 (/28),10.10.10.0,10.10.10.1 - 10.10.10.14,10.10.10.15,10.10.10.1,"R7 ACL / IPv6 LAN (PC6-PC10, S9)",S9 (FastEthernet0/5)
+PC10,FastEthernet0,2001:DB8:7:1::6,/64,2001:db8:7:1::,2001:db8:7:1::1 - 2001:db8:7:1:ffff:ffff:ffff:ffff,N/A (IPv6),2001:DB8:7:1::1,R7 LAN IPv6 Prefix (PC6-PC10),S9 (FastEthernet0/5)
+PC11,FastEthernet0,10.10.10.83,255.255.255.248 (/29),10.10.10.80,10.10.10.81 - 10.10.10.86,10.10.10.87,10.10.10.81,"R11 IPsec VPN Edge LAN (PC11, S10)",S10 (FastEthernet0/1)
+S11,Vlan1,10.10.10.26,255.255.255.248 (/29),10.10.10.24,10.10.10.25 - 10.10.10.30,10.10.10.31,10.10.10.25,"R1 CLI Views LAN (PC0, S11)",SVI
+S1,Vlan30,10.10.10.90,255.255.255.248 (/29),10.10.10.88,10.10.10.89 - 10.10.10.94,10.10.10.95,10.10.10.89,R5 / S1 / S2 / S6 VLAN 30 Management,SVI
+S2,Vlan30,10.10.10.91,255.255.255.248 (/29),10.10.10.88,10.10.10.89 - 10.10.10.94,10.10.10.95,10.10.10.89,R5 / S1 / S2 / S6 VLAN 30 Management,SVI
+S3,Vlan1,10.10.10.42,255.255.255.248 (/29),10.10.10.40,10.10.10.41 - 10.10.10.46,10.10.10.47,10.10.10.41,"R4 IPS LAN (PC2, S3)",SVI
+S4,Vlan1,10.10.10.18,255.255.255.248 (/29),10.10.10.16,10.10.10.17 - 10.10.10.22,10.10.10.23,10.10.10.17,R3 AAA / Syslog / NTP Server LAN,SVI
+S5,Vlan1,10.10.10.34,255.255.255.248 (/29),10.10.10.32,10.10.10.33 - 10.10.10.38,10.10.10.39,10.10.10.33,"R2 IPsec VPN Edge LAN (PC1, S5)",SVI
+S6,Vlan30,10.10.10.92,255.255.255.248 (/29),10.10.10.88,10.10.10.89 - 10.10.10.94,10.10.10.95,10.10.10.89,R5 / S1 / S2 / S6 VLAN 30 Management,SVI
+S7,Vlan1,10.10.10.66,255.255.255.248 (/29),10.10.10.64,10.10.10.65 - 10.10.10.70,10.10.10.71,10.10.10.65,"R6 ZPF DMZ Segment (SRV-WEB, S7)",SVI
+S8,Vlan1,10.10.10.74,255.255.255.248 (/29),10.10.10.72,10.10.10.73 - 10.10.10.78,10.10.10.79,10.10.10.73,"R6 ZPF Inside LAN (PC5, S8)",SVI
+S9,Vlan1,10.10.10.7,255.255.255.240 (/28),10.10.10.0,10.10.10.1 - 10.10.10.14,10.10.10.15,10.10.10.1,"R7 ACL / IPv6 LAN (PC6-PC10, S9)",SVI
+S10,Vlan1,10.10.10.82,255.255.255.248 (/29),10.10.10.80,10.10.10.81 - 10.10.10.86,10.10.10.87,10.10.10.81,"R11 IPsec VPN Edge LAN (PC11, S10)",SVI
+SRV-TACACS,FastEthernet0,10.10.10.19,255.255.255.248 (/29),10.10.10.16,10.10.10.17 - 10.10.10.22,10.10.10.23,10.10.10.17,R3 AAA / Syslog / NTP Server LAN,S4 (FastEthernet0/1)
+SRV-RADIUS,FastEthernet0,10.10.10.21,255.255.255.248 (/29),10.10.10.16,10.10.10.17 - 10.10.10.22,10.10.10.23,10.10.10.17,R3 AAA / Syslog / NTP Server LAN,S4 (FastEthernet0/2)
+SRV-SYSLOG-NTP,FastEthernet0,10.10.10.20,255.255.255.248 (/29),10.10.10.16,10.10.10.17 - 10.10.10.22,10.10.10.23,10.10.10.17,R3 AAA / Syslog / NTP Server LAN,S4 (FastEthernet0/3)
+SRV-WEB,FastEthernet0,10.10.10.67,255.255.255.248 (/29),10.10.10.64,10.10.10.65 - 10.10.10.70,10.10.10.71,10.10.10.65,"R6 ZPF DMZ Segment (SRV-WEB, S7)",S7 (FastEthernet0/1)
+ASA,GigabitEthernet1/1,10.10.10.57,255.255.255.248 (/29),10.10.10.56,10.10.10.57 - 10.10.10.62,10.10.10.63,N/A (L3 Gateway/Transit),"ASA Inside Enclave (PC12, S12)",S12 (GigabitEthernet0/1)
+ASA,GigabitEthernet1/2,10.10.10.49,255.255.255.248 (/29),10.10.10.48,10.10.10.49 - 10.10.10.54,10.10.10.55,N/A (L3 Gateway/Transit),"ASA DMZ Segment (SRV-ASA-DMZ, S13)",S13 (GigabitEthernet0/1)
+ASA,GigabitEthernet1/3,10.10.10.154,255.255.255.252 (/30),10.10.10.152,10.10.10.153 - 10.10.10.154,10.10.10.155,N/A (L3 Gateway/Transit),Ethernet Transit R9 <-> ASA Outside,R9 (GigabitEthernet0/0/1)
+S12,Vlan1,10.10.10.58,255.255.255.248 (/29),10.10.10.56,10.10.10.57 - 10.10.10.62,10.10.10.63,10.10.10.57,"ASA Inside Enclave (PC12, S12)",SVI
+S13,Vlan1,10.10.10.50,255.255.255.248 (/29),10.10.10.48,10.10.10.49 - 10.10.10.54,10.10.10.55,10.10.10.49,"ASA DMZ Segment (SRV-ASA-DMZ, S13)",SVI
+PC12,FastEthernet0,10.10.10.59,255.255.255.248 (/29),10.10.10.56,10.10.10.57 - 10.10.10.62,10.10.10.63,10.10.10.57,"ASA Inside Enclave (PC12, S12)",S12 (FastEthernet0/24)
+SRV-ASA-DMZ,FastEthernet0,10.10.10.51,255.255.255.248 (/29),10.10.10.48,10.10.10.49 - 10.10.10.54,10.10.10.55,10.10.10.49,"ASA DMZ Segment (SRV-ASA-DMZ, S13)",S13 (FastEthernet0/23)

@@ -1,0 +1,470 @@
+Device_Name,Device_Type,Model,Configured_Hostname,Interface,IP_Mask,Admin_Status,Connected_Device,Connected_Port,Cable_Type,Description
+R1,Router,ISR4321,Router,GigabitEthernet0/0/0,unassigned,admin-down,None,None,None,
+R1,Router,ISR4321,Router,GigabitEthernet0/0/1,10.10.10.25 255.255.255.248,up,S11,GigabitEthernet0/1,eStraightThrough,LAN_TO__S11
+R1,Router,ISR4321,Router,Serial0/1/0,10.10.10.113 255.255.255.252,up,R10,Serial0/1/0,Serial,LINK_TO_R10
+R1,Router,ISR4321,Router,Serial0/1/1,unassigned,admin-down,None,None,None,
+R1,Router,ISR4321,Router,Serial0/2/0,unassigned,admin-down,None,None,None,
+R1,Router,ISR4321,Router,Serial0/2/1,unassigned,admin-down,None,None,None,
+R1,Router,ISR4321,Router,Vlan1,unassigned,admin-down,None,None,None,
+R2,Router,ISR4321,Router,GigabitEthernet0/0/0,10.10.10.33 255.255.255.248,up,S5,GigabitEthernet0/1,eStraightThrough,LAN_TO_S5
+R2,Router,ISR4321,Router,GigabitEthernet0/0/1,unassigned,admin-down,None,None,None,
+R2,Router,ISR4321,Router,Serial0/1/0,10.10.10.117 255.255.255.252,up,R10,Serial0/1/1,Serial,LINK_TO_R10
+R2,Router,ISR4321,Router,Serial0/1/1,unassigned,admin-down,None,None,None,
+R2,Router,ISR4321,Router,Serial0/2/0,unassigned,admin-down,None,None,None,
+R2,Router,ISR4321,Router,Serial0/2/1,unassigned,admin-down,None,None,None,
+R2,Router,ISR4321,Router,Vlan1,unassigned,admin-down,None,None,None,
+R3,Router,ISR4321,Router,GigabitEthernet0/0/0,10.10.10.17 255.255.255.248,up,S4,GigabitEthernet0/1,eStraightThrough,LAN_TO_S4
+R3,Router,ISR4321,Router,GigabitEthernet0/0/1,unassigned,admin-down,None,None,None,
+R3,Router,ISR4321,Router,Serial0/1/0,10.10.10.142 255.255.255.252,up,R9,Serial0/1/1,Serial,LINK_TO_R9
+R3,Router,ISR4321,Router,Serial0/1/1,unassigned,admin-down,None,None,None,
+R3,Router,ISR4321,Router,Serial0/2/0,unassigned,admin-down,None,None,None,
+R3,Router,ISR4321,Router,Serial0/2/1,unassigned,admin-down,None,None,None,
+R3,Router,ISR4321,Router,Vlan1,unassigned,admin-down,None,None,None,
+R4,Router,ISR4321,Router,GigabitEthernet0/0/0,10.10.10.41 255.255.255.248,up,S3,GigabitEthernet0/1,eStraightThrough,
+R4,Router,ISR4321,Router,GigabitEthernet0/0/1,unassigned,admin-down,None,None,None,
+R4,Router,ISR4321,Router,Serial0/1/0,unassigned,admin-down,None,None,None,
+R4,Router,ISR4321,Router,Serial0/1/1,10.10.10.146 255.255.255.252,up,R9,Serial0/2/0,Serial,LINK_TO_R9
+R4,Router,ISR4321,Router,Serial0/2/0,unassigned,admin-down,None,None,None,
+R4,Router,ISR4321,Router,Serial0/2/1,unassigned,admin-down,None,None,None,
+R4,Router,ISR4321,Router,Vlan1,unassigned,admin-down,None,None,None,
+R5,Router,ISR4321,R5,GigabitEthernet0/0/0,unassigned,up,S2,GigabitEthernet0/1,eStraightThrough,TRUNK_TO_S2
+R5,Router,ISR4321,R5,GigabitEthernet0/0/0.10,10.10.10.97 255.255.255.248,up,S2,GigabitEthernet0/1,eStraightThrough,VLLAN10_USERS
+R5,Router,ISR4321,R5,GigabitEthernet0/0/0.20,10.10.10.105 255.255.255.248,up,S2,GigabitEthernet0/1,eStraightThrough,VLAN20_USERS
+R5,Router,ISR4321,R5,GigabitEthernet0/0/0.30,10.10.10.89 255.255.255.248,up,S2,GigabitEthernet0/1,eStraightThrough,VLAN30_MANAGEMENT
+R5,Router,ISR4321,R5,GigabitEthernet0/0/0.99,unassigned,up,S2,GigabitEthernet0/1,eStraightThrough,VLAN99_NATIVE_ONLY
+R5,Router,ISR4321,R5,GigabitEthernet0/0/1,10.10.10.150 255.255.255.252,up,R9,GigabitEthernet0/0/0,eStraightThrough,TRANSIT_TO_R9
+R5,Router,ISR4321,R5,Serial0/1/0,unassigned,admin-down,None,None,None,
+R5,Router,ISR4321,R5,Serial0/1/1,unassigned,admin-down,None,None,None,
+R5,Router,ISR4321,R5,Serial0/2/0,unassigned,admin-down,None,None,None,
+R5,Router,ISR4321,R5,Serial0/2/1,unassigned,admin-down,None,None,None,
+R5,Router,ISR4321,R5,Vlan1,unassigned,admin-down,None,None,None,
+R6,Router,ISR4321,Router,GigabitEthernet0/0/0,10.10.10.65 255.255.255.248,up,S7,GigabitEthernet0/1,eStraightThrough,LAN_TO_S7_DMZ
+R6,Router,ISR4321,Router,GigabitEthernet0/0/1,10.10.10.73 255.255.255.248,up,S8,GigabitEthernet0/1,eStraightThrough,LAN_TO_S8_INSIDE
+R6,Router,ISR4321,Router,Serial0/1/0,10.10.10.158 255.255.255.252,up,R8,Serial0/1/0,Serial,LINK_TO_R8
+R6,Router,ISR4321,Router,Serial0/1/1,unassigned,admin-down,None,None,None,
+R6,Router,ISR4321,Router,Serial0/2/0,unassigned,admin-down,None,None,None,
+R6,Router,ISR4321,Router,Serial0/2/1,unassigned,admin-down,None,None,None,
+R6,Router,ISR4321,Router,Vlan1,unassigned,admin-down,None,None,None,
+R7,Router,ISR4321,R7,GigabitEthernet0/0/0,unassigned,admin-down,None,None,None,
+R7,Router,ISR4321,R7,GigabitEthernet0/0/1,10.10.10.1 255.255.255.240,up,S9,GigabitEthernet0/1,eStraightThrough,LAN_TO_S9
+R7,Router,ISR4321,R7,Serial0/1/0,10.10.10.162 255.255.255.252,up,R8,Serial0/1/1,Serial,LINK_TO_R8
+R7,Router,ISR4321,R7,Serial0/1/1,unassigned,admin-down,None,None,None,
+R7,Router,ISR4321,R7,Serial0/2/0,unassigned,admin-down,None,None,None,
+R7,Router,ISR4321,R7,Serial0/2/1,unassigned,admin-down,None,None,None,
+R7,Router,ISR4321,R7,Vlan1,unassigned,admin-down,None,None,None,
+R8,Router,ISR4321,R8,GigabitEthernet0/0/0,unassigned,admin-down,None,None,None,
+R8,Router,ISR4321,R8,GigabitEthernet0/0/1,unassigned,admin-down,None,None,None,
+R8,Router,ISR4321,R8,Serial0/1/0,10.10.10.157 255.255.255.252,up,R6,Serial0/1/0,Serial,LINK_TO_R6
+R8,Router,ISR4321,R8,Serial0/1/1,10.10.10.161 255.255.255.252,up,R7,Serial0/1/0,Serial,LINK_TO_R7
+R8,Router,ISR4321,R8,Serial0/2/0,10.10.10.134 255.255.255.252,up,R12,Serial0/2/0,Serial,LINK_TO_R12
+R8,Router,ISR4321,R8,Serial0/2/1,10.10.10.138 255.255.255.252,up,R9,Serial0/2/1,Serial,LINK_TO_R9
+R8,Router,ISR4321,R8,Vlan1,unassigned,admin-down,None,None,None,
+R9,Router,ISR4321,R9,GigabitEthernet0/0/0,10.10.10.149 255.255.255.252,up,R5,GigabitEthernet0/0/1,eStraightThrough,TRANSIT_TO_R5
+R9,Router,ISR4321,R9,GigabitEthernet0/0/1,10.10.10.153 255.255.255.252,up,ASA,GigabitEthernet1/3,eStraightThrough,LINK_TO_ASA_OUTSIDE
+R9,Router,ISR4321,R9,Serial0/1/0,10.10.10.122 255.255.255.252,up,R10,Serial0/2/0,Serial,LINK_TO_R10
+R9,Router,ISR4321,R9,Serial0/1/1,10.10.10.141 255.255.255.252,up,R3,Serial0/1/0,Serial,LINK_TO_R3
+R9,Router,ISR4321,R9,Serial0/2/0,10.10.10.145 255.255.255.252,up,R4,Serial0/1/1,Serial,LINK_TO_R4
+R9,Router,ISR4321,R9,Serial0/2/1,10.10.10.137 255.255.255.252,up,R8,Serial0/2/1,Serial,LINK_TO_R8
+R9,Router,ISR4321,R9,Vlan1,unassigned,admin-down,None,None,None,
+R10,Router,ISR4321,R10,GigabitEthernet0/0/0,unassigned,admin-down,None,None,None,
+R10,Router,ISR4321,R10,GigabitEthernet0/0/1,unassigned,admin-down,None,None,None,
+R10,Router,ISR4321,R10,Serial0/1/0,10.10.10.114 255.255.255.252,up,R1,Serial0/1/0,Serial,LINK_TO_R1
+R10,Router,ISR4321,R10,Serial0/1/1,10.10.10.118 255.255.255.252,up,R2,Serial0/1/0,Serial,LINK_TO_R2
+R10,Router,ISR4321,R10,Serial0/2/0,10.10.10.121 255.255.255.252,up,R9,Serial0/1/0,Serial,LINK_TO_R9
+R10,Router,ISR4321,R10,Serial0/2/1,10.10.10.125 255.255.255.252,up,R12,Serial0/1/0,Serial,LINK_TO_R12
+R10,Router,ISR4321,R10,Vlan1,unassigned,admin-down,None,None,None,
+R11,Router,ISR4321,R11,GigabitEthernet0/0/0,10.10.10.81 255.255.255.248,up,S10,GigabitEthernet0/1,eStraightThrough,LAN_TO_S10
+R11,Router,ISR4321,R11,GigabitEthernet0/0/1,unassigned,admin-down,None,None,None,
+R11,Router,ISR4321,R11,Serial0/1/0,10.10.10.130 255.255.255.252,up,R12,Serial0/1/1,Serial,LINK_TO_R12
+R11,Router,ISR4321,R11,Serial0/1/1,unassigned,admin-down,None,None,None,
+R11,Router,ISR4321,R11,Serial0/2/0,unassigned,admin-down,None,None,None,
+R11,Router,ISR4321,R11,Serial0/2/1,unassigned,admin-down,None,None,None,
+R11,Router,ISR4321,R11,Vlan1,unassigned,admin-down,None,None,None,
+R12,Router,ISR4321,R12,GigabitEthernet0/0/0,unassigned,admin-down,None,None,None,
+R12,Router,ISR4321,R12,GigabitEthernet0/0/1,unassigned,admin-down,None,None,None,
+R12,Router,ISR4321,R12,Serial0/1/0,10.10.10.126 255.255.255.252,up,R10,Serial0/2/1,Serial,LINK_TO_R10
+R12,Router,ISR4321,R12,Serial0/1/1,10.10.10.129 255.255.255.252,up,R11,Serial0/1/0,Serial,LINK_TO_R11
+R12,Router,ISR4321,R12,Serial0/2/0,10.10.10.133 255.255.255.252,up,R8,Serial0/2/0,Serial,LINK_TO_R8
+R12,Router,ISR4321,R12,Serial0/2/1,unassigned,admin-down,None,None,None,
+R12,Router,ISR4321,R12,Vlan1,unassigned,admin-down,None,None,None,
+PC0,Pc,PC-PT,PC,FastEthernet0,10.10.10.27 255.255.255.248,up,S11,FastEthernet0/1,eStraightThrough,
+PC1,Pc,PC-PT,PC,FastEthernet0,10.10.10.35 255.255.255.248,up,S5,FastEthernet0/1,eStraightThrough,
+PC2,Pc,PC-PT,PC,FastEthernet0,10.10.10.43 255.255.255.248,up,S3,FastEthernet0/1,eStraightThrough,
+PC3,Pc,PC-PT,PC,FastEthernet0,10.10.10.98 255.255.255.248,up,S1,FastEthernet0/1,eStraightThrough,
+PC4,Pc,PC-PT,PC,FastEthernet0,10.10.10.106 255.255.255.248,up,S6,FastEthernet0/1,eStraightThrough,
+PC5,Pc,PC-PT,PC,FastEthernet0,10.10.10.75 255.255.255.248,up,S8,FastEthernet0/1,eStraightThrough,
+PC6,Pc,PC-PT,PC,FastEthernet0,10.10.10.2 255.255.255.240,up,S9,FastEthernet0/1,eStraightThrough,
+PC7,Pc,PC-PT,PC,FastEthernet0,10.10.10.3 255.255.255.240,up,S9,FastEthernet0/2,eStraightThrough,
+PC8,Pc,PC-PT,PC,FastEthernet0,10.10.10.4 255.255.255.240,up,S9,FastEthernet0/3,eStraightThrough,
+PC9,Pc,PC-PT,PC,FastEthernet0,10.10.10.5 255.255.255.240,up,S9,FastEthernet0/4,eStraightThrough,
+PC10,Pc,PC-PT,PC,FastEthernet0,10.10.10.6 255.255.255.240,up,S9,FastEthernet0/5,eStraightThrough,
+PC11,Pc,PC-PT,PC,FastEthernet0,10.10.10.83 255.255.255.248,up,S10,FastEthernet0/1,eStraightThrough,
+S11,Switch,2960-24TT,S11,FastEthernet0/1,unassigned,up,PC0,FastEthernet0,eStraightThrough,
+S11,Switch,2960-24TT,S11,FastEthernet0/2,unassigned,up,None,None,None,
+S11,Switch,2960-24TT,S11,FastEthernet0/3,unassigned,up,None,None,None,
+S11,Switch,2960-24TT,S11,FastEthernet0/4,unassigned,up,None,None,None,
+S11,Switch,2960-24TT,S11,FastEthernet0/5,unassigned,up,None,None,None,
+S11,Switch,2960-24TT,S11,FastEthernet0/6,unassigned,up,None,None,None,
+S11,Switch,2960-24TT,S11,FastEthernet0/7,unassigned,up,None,None,None,
+S11,Switch,2960-24TT,S11,FastEthernet0/8,unassigned,up,None,None,None,
+S11,Switch,2960-24TT,S11,FastEthernet0/9,unassigned,up,None,None,None,
+S11,Switch,2960-24TT,S11,FastEthernet0/10,unassigned,up,None,None,None,
+S11,Switch,2960-24TT,S11,FastEthernet0/11,unassigned,up,None,None,None,
+S11,Switch,2960-24TT,S11,FastEthernet0/12,unassigned,up,None,None,None,
+S11,Switch,2960-24TT,S11,FastEthernet0/13,unassigned,up,None,None,None,
+S11,Switch,2960-24TT,S11,FastEthernet0/14,unassigned,up,None,None,None,
+S11,Switch,2960-24TT,S11,FastEthernet0/15,unassigned,up,None,None,None,
+S11,Switch,2960-24TT,S11,FastEthernet0/16,unassigned,up,None,None,None,
+S11,Switch,2960-24TT,S11,FastEthernet0/17,unassigned,up,None,None,None,
+S11,Switch,2960-24TT,S11,FastEthernet0/18,unassigned,up,None,None,None,
+S11,Switch,2960-24TT,S11,FastEthernet0/19,unassigned,up,None,None,None,
+S11,Switch,2960-24TT,S11,FastEthernet0/20,unassigned,up,None,None,None,
+S11,Switch,2960-24TT,S11,FastEthernet0/21,unassigned,up,None,None,None,
+S11,Switch,2960-24TT,S11,FastEthernet0/22,unassigned,up,None,None,None,
+S11,Switch,2960-24TT,S11,FastEthernet0/23,unassigned,up,None,None,None,
+S11,Switch,2960-24TT,S11,FastEthernet0/24,unassigned,up,None,None,None,
+S11,Switch,2960-24TT,S11,GigabitEthernet0/1,unassigned,up,R1,GigabitEthernet0/0/1,eStraightThrough,
+S11,Switch,2960-24TT,S11,GigabitEthernet0/2,unassigned,up,None,None,None,
+S11,Switch,2960-24TT,S11,Vlan1,10.10.10.26 255.255.255.248,up,None,None,None,SWITCH_MANAGEMENT
+S1,Switch,2960-24TT,S1,FastEthernet0/1,unassigned,up,PC3,FastEthernet0,eStraightThrough,PC3_VLAN10
+S1,Switch,2960-24TT,S1,FastEthernet0/2,unassigned,up,S2,FastEthernet0/1,eCrossOver,TRUNK_TO_S2
+S1,Switch,2960-24TT,S1,FastEthernet0/3,unassigned,up,S6,FastEthernet0/3,eCrossOver,TRUNK_TO_S6
+S1,Switch,2960-24TT,S1,FastEthernet0/4,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S1,Switch,2960-24TT,S1,FastEthernet0/5,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S1,Switch,2960-24TT,S1,FastEthernet0/6,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S1,Switch,2960-24TT,S1,FastEthernet0/7,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S1,Switch,2960-24TT,S1,FastEthernet0/8,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S1,Switch,2960-24TT,S1,FastEthernet0/9,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S1,Switch,2960-24TT,S1,FastEthernet0/10,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S1,Switch,2960-24TT,S1,FastEthernet0/11,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S1,Switch,2960-24TT,S1,FastEthernet0/12,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S1,Switch,2960-24TT,S1,FastEthernet0/13,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S1,Switch,2960-24TT,S1,FastEthernet0/14,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S1,Switch,2960-24TT,S1,FastEthernet0/15,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S1,Switch,2960-24TT,S1,FastEthernet0/16,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S1,Switch,2960-24TT,S1,FastEthernet0/17,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S1,Switch,2960-24TT,S1,FastEthernet0/18,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S1,Switch,2960-24TT,S1,FastEthernet0/19,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S1,Switch,2960-24TT,S1,FastEthernet0/20,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S1,Switch,2960-24TT,S1,FastEthernet0/21,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S1,Switch,2960-24TT,S1,FastEthernet0/22,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S1,Switch,2960-24TT,S1,FastEthernet0/23,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S1,Switch,2960-24TT,S1,FastEthernet0/24,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S1,Switch,2960-24TT,S1,GigabitEthernet0/1,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S1,Switch,2960-24TT,S1,GigabitEthernet0/2,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S1,Switch,2960-24TT,S1,Vlan1,unassigned,admin-down,None,None,None,
+S1,Switch,2960-24TT,S1,Vlan30,10.10.10.90 255.255.255.248,up,None,None,None,SWITCH_MANAGEMENT
+S2,Switch,2960-24TT,S2,FastEthernet0/1,unassigned,up,S1,FastEthernet0/2,eCrossOver,TRUNK_TO_S1_AND_S6
+S2,Switch,2960-24TT,S2,FastEthernet0/2,unassigned,up,S6,FastEthernet0/2,eCrossOver,TRUNK_TO_S1_AND_S6
+S2,Switch,2960-24TT,S2,FastEthernet0/3,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S2,Switch,2960-24TT,S2,FastEthernet0/4,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S2,Switch,2960-24TT,S2,FastEthernet0/5,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S2,Switch,2960-24TT,S2,FastEthernet0/6,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S2,Switch,2960-24TT,S2,FastEthernet0/7,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S2,Switch,2960-24TT,S2,FastEthernet0/8,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S2,Switch,2960-24TT,S2,FastEthernet0/9,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S2,Switch,2960-24TT,S2,FastEthernet0/10,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S2,Switch,2960-24TT,S2,FastEthernet0/11,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S2,Switch,2960-24TT,S2,FastEthernet0/12,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S2,Switch,2960-24TT,S2,FastEthernet0/13,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S2,Switch,2960-24TT,S2,FastEthernet0/14,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S2,Switch,2960-24TT,S2,FastEthernet0/15,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S2,Switch,2960-24TT,S2,FastEthernet0/16,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S2,Switch,2960-24TT,S2,FastEthernet0/17,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S2,Switch,2960-24TT,S2,FastEthernet0/18,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S2,Switch,2960-24TT,S2,FastEthernet0/19,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S2,Switch,2960-24TT,S2,FastEthernet0/20,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S2,Switch,2960-24TT,S2,FastEthernet0/21,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S2,Switch,2960-24TT,S2,FastEthernet0/22,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S2,Switch,2960-24TT,S2,FastEthernet0/23,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S2,Switch,2960-24TT,S2,FastEthernet0/24,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S2,Switch,2960-24TT,S2,GigabitEthernet0/1,unassigned,up,R5,GigabitEthernet0/0/0,eStraightThrough,TRUNK_TO_R5
+S2,Switch,2960-24TT,S2,GigabitEthernet0/2,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S2,Switch,2960-24TT,S2,Vlan1,unassigned,admin-down,None,None,None,
+S2,Switch,2960-24TT,S2,Vlan30,10.10.10.91 255.255.255.248,up,None,None,None,SWITCH_MANAGEMENT
+S3,Switch,2960-24TT,S3,FastEthernet0/1,unassigned,up,PC2,FastEthernet0,eStraightThrough,
+S3,Switch,2960-24TT,S3,FastEthernet0/2,unassigned,up,None,None,None,
+S3,Switch,2960-24TT,S3,FastEthernet0/3,unassigned,up,None,None,None,
+S3,Switch,2960-24TT,S3,FastEthernet0/4,unassigned,up,None,None,None,
+S3,Switch,2960-24TT,S3,FastEthernet0/5,unassigned,up,None,None,None,
+S3,Switch,2960-24TT,S3,FastEthernet0/6,unassigned,up,None,None,None,
+S3,Switch,2960-24TT,S3,FastEthernet0/7,unassigned,up,None,None,None,
+S3,Switch,2960-24TT,S3,FastEthernet0/8,unassigned,up,None,None,None,
+S3,Switch,2960-24TT,S3,FastEthernet0/9,unassigned,up,None,None,None,
+S3,Switch,2960-24TT,S3,FastEthernet0/10,unassigned,up,None,None,None,
+S3,Switch,2960-24TT,S3,FastEthernet0/11,unassigned,up,None,None,None,
+S3,Switch,2960-24TT,S3,FastEthernet0/12,unassigned,up,None,None,None,
+S3,Switch,2960-24TT,S3,FastEthernet0/13,unassigned,up,None,None,None,
+S3,Switch,2960-24TT,S3,FastEthernet0/14,unassigned,up,None,None,None,
+S3,Switch,2960-24TT,S3,FastEthernet0/15,unassigned,up,None,None,None,
+S3,Switch,2960-24TT,S3,FastEthernet0/16,unassigned,up,None,None,None,
+S3,Switch,2960-24TT,S3,FastEthernet0/17,unassigned,up,None,None,None,
+S3,Switch,2960-24TT,S3,FastEthernet0/18,unassigned,up,None,None,None,
+S3,Switch,2960-24TT,S3,FastEthernet0/19,unassigned,up,None,None,None,
+S3,Switch,2960-24TT,S3,FastEthernet0/20,unassigned,up,None,None,None,
+S3,Switch,2960-24TT,S3,FastEthernet0/21,unassigned,up,None,None,None,
+S3,Switch,2960-24TT,S3,FastEthernet0/22,unassigned,up,None,None,None,
+S3,Switch,2960-24TT,S3,FastEthernet0/23,unassigned,up,None,None,None,
+S3,Switch,2960-24TT,S3,FastEthernet0/24,unassigned,up,None,None,None,
+S3,Switch,2960-24TT,S3,GigabitEthernet0/1,unassigned,up,R4,GigabitEthernet0/0/0,eStraightThrough,
+S3,Switch,2960-24TT,S3,GigabitEthernet0/2,unassigned,up,None,None,None,
+S3,Switch,2960-24TT,S3,Vlan1,10.10.10.42 255.255.255.248,up,None,None,None,SWITCH_MANAGEMENT
+S4,Switch,2960-24TT,S4,FastEthernet0/1,unassigned,up,SRV-TACACS,FastEthernet0,eStraightThrough,
+S4,Switch,2960-24TT,S4,FastEthernet0/2,unassigned,up,SRV-RADIUS,FastEthernet0,eStraightThrough,
+S4,Switch,2960-24TT,S4,FastEthernet0/3,unassigned,up,SRV-SYSLOG-NTP,FastEthernet0,eStraightThrough,
+S4,Switch,2960-24TT,S4,FastEthernet0/4,unassigned,up,None,None,None,
+S4,Switch,2960-24TT,S4,FastEthernet0/5,unassigned,up,None,None,None,
+S4,Switch,2960-24TT,S4,FastEthernet0/6,unassigned,up,None,None,None,
+S4,Switch,2960-24TT,S4,FastEthernet0/7,unassigned,up,None,None,None,
+S4,Switch,2960-24TT,S4,FastEthernet0/8,unassigned,up,None,None,None,
+S4,Switch,2960-24TT,S4,FastEthernet0/9,unassigned,up,None,None,None,
+S4,Switch,2960-24TT,S4,FastEthernet0/10,unassigned,up,None,None,None,
+S4,Switch,2960-24TT,S4,FastEthernet0/11,unassigned,up,None,None,None,
+S4,Switch,2960-24TT,S4,FastEthernet0/12,unassigned,up,None,None,None,
+S4,Switch,2960-24TT,S4,FastEthernet0/13,unassigned,up,None,None,None,
+S4,Switch,2960-24TT,S4,FastEthernet0/14,unassigned,up,None,None,None,
+S4,Switch,2960-24TT,S4,FastEthernet0/15,unassigned,up,None,None,None,
+S4,Switch,2960-24TT,S4,FastEthernet0/16,unassigned,up,None,None,None,
+S4,Switch,2960-24TT,S4,FastEthernet0/17,unassigned,up,None,None,None,
+S4,Switch,2960-24TT,S4,FastEthernet0/18,unassigned,up,None,None,None,
+S4,Switch,2960-24TT,S4,FastEthernet0/19,unassigned,up,None,None,None,
+S4,Switch,2960-24TT,S4,FastEthernet0/20,unassigned,up,None,None,None,
+S4,Switch,2960-24TT,S4,FastEthernet0/21,unassigned,up,None,None,None,
+S4,Switch,2960-24TT,S4,FastEthernet0/22,unassigned,up,None,None,None,
+S4,Switch,2960-24TT,S4,FastEthernet0/23,unassigned,up,None,None,None,
+S4,Switch,2960-24TT,S4,FastEthernet0/24,unassigned,up,None,None,None,
+S4,Switch,2960-24TT,S4,GigabitEthernet0/1,unassigned,up,R3,GigabitEthernet0/0/0,eStraightThrough,
+S4,Switch,2960-24TT,S4,GigabitEthernet0/2,unassigned,up,None,None,None,
+S4,Switch,2960-24TT,S4,Vlan1,10.10.10.18 255.255.255.248,up,None,None,None,SWITCH_MANAGEMENT
+S5,Switch,2960-24TT,S5,FastEthernet0/1,unassigned,up,PC1,FastEthernet0,eStraightThrough,
+S5,Switch,2960-24TT,S5,FastEthernet0/2,unassigned,up,None,None,None,
+S5,Switch,2960-24TT,S5,FastEthernet0/3,unassigned,up,None,None,None,
+S5,Switch,2960-24TT,S5,FastEthernet0/4,unassigned,up,None,None,None,
+S5,Switch,2960-24TT,S5,FastEthernet0/5,unassigned,up,None,None,None,
+S5,Switch,2960-24TT,S5,FastEthernet0/6,unassigned,up,None,None,None,
+S5,Switch,2960-24TT,S5,FastEthernet0/7,unassigned,up,None,None,None,
+S5,Switch,2960-24TT,S5,FastEthernet0/8,unassigned,up,None,None,None,
+S5,Switch,2960-24TT,S5,FastEthernet0/9,unassigned,up,None,None,None,
+S5,Switch,2960-24TT,S5,FastEthernet0/10,unassigned,up,None,None,None,
+S5,Switch,2960-24TT,S5,FastEthernet0/11,unassigned,up,None,None,None,
+S5,Switch,2960-24TT,S5,FastEthernet0/12,unassigned,up,None,None,None,
+S5,Switch,2960-24TT,S5,FastEthernet0/13,unassigned,up,None,None,None,
+S5,Switch,2960-24TT,S5,FastEthernet0/14,unassigned,up,None,None,None,
+S5,Switch,2960-24TT,S5,FastEthernet0/15,unassigned,up,None,None,None,
+S5,Switch,2960-24TT,S5,FastEthernet0/16,unassigned,up,None,None,None,
+S5,Switch,2960-24TT,S5,FastEthernet0/17,unassigned,up,None,None,None,
+S5,Switch,2960-24TT,S5,FastEthernet0/18,unassigned,up,None,None,None,
+S5,Switch,2960-24TT,S5,FastEthernet0/19,unassigned,up,None,None,None,
+S5,Switch,2960-24TT,S5,FastEthernet0/20,unassigned,up,None,None,None,
+S5,Switch,2960-24TT,S5,FastEthernet0/21,unassigned,up,None,None,None,
+S5,Switch,2960-24TT,S5,FastEthernet0/22,unassigned,up,None,None,None,
+S5,Switch,2960-24TT,S5,FastEthernet0/23,unassigned,up,None,None,None,
+S5,Switch,2960-24TT,S5,FastEthernet0/24,unassigned,up,None,None,None,
+S5,Switch,2960-24TT,S5,GigabitEthernet0/1,unassigned,up,R2,GigabitEthernet0/0/0,eStraightThrough,
+S5,Switch,2960-24TT,S5,GigabitEthernet0/2,unassigned,up,None,None,None,
+S5,Switch,2960-24TT,S5,Vlan1,10.10.10.34 255.255.255.248,up,None,None,None,SWITCH__MANAGEMENT
+S6,Switch,2960-24TT,S6,FastEthernet0/1,unassigned,up,PC4,FastEthernet0,eStraightThrough,PC4_VLAN20
+S6,Switch,2960-24TT,S6,FastEthernet0/2,unassigned,up,S2,FastEthernet0/2,eCrossOver,TRUNK_TO_S2
+S6,Switch,2960-24TT,S6,FastEthernet0/3,unassigned,up,S1,FastEthernet0/3,eCrossOver,TRUNK_TO_S1
+S6,Switch,2960-24TT,S6,FastEthernet0/4,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S6,Switch,2960-24TT,S6,FastEthernet0/5,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S6,Switch,2960-24TT,S6,FastEthernet0/6,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S6,Switch,2960-24TT,S6,FastEthernet0/7,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S6,Switch,2960-24TT,S6,FastEthernet0/8,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S6,Switch,2960-24TT,S6,FastEthernet0/9,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S6,Switch,2960-24TT,S6,FastEthernet0/10,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S6,Switch,2960-24TT,S6,FastEthernet0/11,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S6,Switch,2960-24TT,S6,FastEthernet0/12,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S6,Switch,2960-24TT,S6,FastEthernet0/13,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S6,Switch,2960-24TT,S6,FastEthernet0/14,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S6,Switch,2960-24TT,S6,FastEthernet0/15,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S6,Switch,2960-24TT,S6,FastEthernet0/16,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S6,Switch,2960-24TT,S6,FastEthernet0/17,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S6,Switch,2960-24TT,S6,FastEthernet0/18,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S6,Switch,2960-24TT,S6,FastEthernet0/19,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S6,Switch,2960-24TT,S6,FastEthernet0/20,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S6,Switch,2960-24TT,S6,FastEthernet0/21,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S6,Switch,2960-24TT,S6,FastEthernet0/22,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S6,Switch,2960-24TT,S6,FastEthernet0/23,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S6,Switch,2960-24TT,S6,FastEthernet0/24,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S6,Switch,2960-24TT,S6,GigabitEthernet0/1,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S6,Switch,2960-24TT,S6,GigabitEthernet0/2,unassigned,admin-down,None,None,None,UNUSED_BLACK_HOLE
+S6,Switch,2960-24TT,S6,Vlan1,unassigned,admin-down,None,None,None,
+S6,Switch,2960-24TT,S6,Vlan30,10.10.10.92 255.255.255.248,up,None,None,None,SWITCH_MANAGEMMENT
+S7,Switch,2960-24TT,S7,FastEthernet0/1,unassigned,up,SRV-WEB,FastEthernet0,eStraightThrough,
+S7,Switch,2960-24TT,S7,FastEthernet0/2,unassigned,up,None,None,None,
+S7,Switch,2960-24TT,S7,FastEthernet0/3,unassigned,up,None,None,None,
+S7,Switch,2960-24TT,S7,FastEthernet0/4,unassigned,up,None,None,None,
+S7,Switch,2960-24TT,S7,FastEthernet0/5,unassigned,up,None,None,None,
+S7,Switch,2960-24TT,S7,FastEthernet0/6,unassigned,up,None,None,None,
+S7,Switch,2960-24TT,S7,FastEthernet0/7,unassigned,up,None,None,None,
+S7,Switch,2960-24TT,S7,FastEthernet0/8,unassigned,up,None,None,None,
+S7,Switch,2960-24TT,S7,FastEthernet0/9,unassigned,up,None,None,None,
+S7,Switch,2960-24TT,S7,FastEthernet0/10,unassigned,up,None,None,None,
+S7,Switch,2960-24TT,S7,FastEthernet0/11,unassigned,up,None,None,None,
+S7,Switch,2960-24TT,S7,FastEthernet0/12,unassigned,up,None,None,None,
+S7,Switch,2960-24TT,S7,FastEthernet0/13,unassigned,up,None,None,None,
+S7,Switch,2960-24TT,S7,FastEthernet0/14,unassigned,up,None,None,None,
+S7,Switch,2960-24TT,S7,FastEthernet0/15,unassigned,up,None,None,None,
+S7,Switch,2960-24TT,S7,FastEthernet0/16,unassigned,up,None,None,None,
+S7,Switch,2960-24TT,S7,FastEthernet0/17,unassigned,up,None,None,None,
+S7,Switch,2960-24TT,S7,FastEthernet0/18,unassigned,up,None,None,None,
+S7,Switch,2960-24TT,S7,FastEthernet0/19,unassigned,up,None,None,None,
+S7,Switch,2960-24TT,S7,FastEthernet0/20,unassigned,up,None,None,None,
+S7,Switch,2960-24TT,S7,FastEthernet0/21,unassigned,up,None,None,None,
+S7,Switch,2960-24TT,S7,FastEthernet0/22,unassigned,up,None,None,None,
+S7,Switch,2960-24TT,S7,FastEthernet0/23,unassigned,up,None,None,None,
+S7,Switch,2960-24TT,S7,FastEthernet0/24,unassigned,up,None,None,None,
+S7,Switch,2960-24TT,S7,GigabitEthernet0/1,unassigned,up,R6,GigabitEthernet0/0/0,eStraightThrough,
+S7,Switch,2960-24TT,S7,GigabitEthernet0/2,unassigned,up,None,None,None,
+S7,Switch,2960-24TT,S7,Vlan1,10.10.10.66 255.255.255.248,up,None,None,None,SWITCH_MANAGEMENT
+S8,Switch,2960-24TT,S8,FastEthernet0/1,unassigned,up,PC5,FastEthernet0,eStraightThrough,
+S8,Switch,2960-24TT,S8,FastEthernet0/2,unassigned,up,None,None,None,
+S8,Switch,2960-24TT,S8,FastEthernet0/3,unassigned,up,None,None,None,
+S8,Switch,2960-24TT,S8,FastEthernet0/4,unassigned,up,None,None,None,
+S8,Switch,2960-24TT,S8,FastEthernet0/5,unassigned,up,None,None,None,
+S8,Switch,2960-24TT,S8,FastEthernet0/6,unassigned,up,None,None,None,
+S8,Switch,2960-24TT,S8,FastEthernet0/7,unassigned,up,None,None,None,
+S8,Switch,2960-24TT,S8,FastEthernet0/8,unassigned,up,None,None,None,
+S8,Switch,2960-24TT,S8,FastEthernet0/9,unassigned,up,None,None,None,
+S8,Switch,2960-24TT,S8,FastEthernet0/10,unassigned,up,None,None,None,
+S8,Switch,2960-24TT,S8,FastEthernet0/11,unassigned,up,None,None,None,
+S8,Switch,2960-24TT,S8,FastEthernet0/12,unassigned,up,None,None,None,
+S8,Switch,2960-24TT,S8,FastEthernet0/13,unassigned,up,None,None,None,
+S8,Switch,2960-24TT,S8,FastEthernet0/14,unassigned,up,None,None,None,
+S8,Switch,2960-24TT,S8,FastEthernet0/15,unassigned,up,None,None,None,
+S8,Switch,2960-24TT,S8,FastEthernet0/16,unassigned,up,None,None,None,
+S8,Switch,2960-24TT,S8,FastEthernet0/17,unassigned,up,None,None,None,
+S8,Switch,2960-24TT,S8,FastEthernet0/18,unassigned,up,None,None,None,
+S8,Switch,2960-24TT,S8,FastEthernet0/19,unassigned,up,None,None,None,
+S8,Switch,2960-24TT,S8,FastEthernet0/20,unassigned,up,None,None,None,
+S8,Switch,2960-24TT,S8,FastEthernet0/21,unassigned,up,None,None,None,
+S8,Switch,2960-24TT,S8,FastEthernet0/22,unassigned,up,None,None,None,
+S8,Switch,2960-24TT,S8,FastEthernet0/23,unassigned,up,None,None,None,
+S8,Switch,2960-24TT,S8,FastEthernet0/24,unassigned,up,None,None,None,
+S8,Switch,2960-24TT,S8,GigabitEthernet0/1,unassigned,up,R6,GigabitEthernet0/0/1,eStraightThrough,
+S8,Switch,2960-24TT,S8,GigabitEthernet0/2,unassigned,up,None,None,None,
+S8,Switch,2960-24TT,S8,Vlan1,10.10.10.74 255.255.255.248,up,None,None,None,SWITCH_MANAGEMENT
+S9,Switch,2960-24TT,S9,FastEthernet0/1,unassigned,up,PC6,FastEthernet0,eStraightThrough,
+S9,Switch,2960-24TT,S9,FastEthernet0/2,unassigned,up,PC7,FastEthernet0,eStraightThrough,
+S9,Switch,2960-24TT,S9,FastEthernet0/3,unassigned,up,PC8,FastEthernet0,eStraightThrough,
+S9,Switch,2960-24TT,S9,FastEthernet0/4,unassigned,up,PC9,FastEthernet0,eStraightThrough,
+S9,Switch,2960-24TT,S9,FastEthernet0/5,unassigned,up,PC10,FastEthernet0,eStraightThrough,
+S9,Switch,2960-24TT,S9,FastEthernet0/6,unassigned,up,None,None,None,
+S9,Switch,2960-24TT,S9,FastEthernet0/7,unassigned,up,None,None,None,
+S9,Switch,2960-24TT,S9,FastEthernet0/8,unassigned,up,None,None,None,
+S9,Switch,2960-24TT,S9,FastEthernet0/9,unassigned,up,None,None,None,
+S9,Switch,2960-24TT,S9,FastEthernet0/10,unassigned,up,None,None,None,
+S9,Switch,2960-24TT,S9,FastEthernet0/11,unassigned,up,None,None,None,
+S9,Switch,2960-24TT,S9,FastEthernet0/12,unassigned,up,None,None,None,
+S9,Switch,2960-24TT,S9,FastEthernet0/13,unassigned,up,None,None,None,
+S9,Switch,2960-24TT,S9,FastEthernet0/14,unassigned,up,None,None,None,
+S9,Switch,2960-24TT,S9,FastEthernet0/15,unassigned,up,None,None,None,
+S9,Switch,2960-24TT,S9,FastEthernet0/16,unassigned,up,None,None,None,
+S9,Switch,2960-24TT,S9,FastEthernet0/17,unassigned,up,None,None,None,
+S9,Switch,2960-24TT,S9,FastEthernet0/18,unassigned,up,None,None,None,
+S9,Switch,2960-24TT,S9,FastEthernet0/19,unassigned,up,None,None,None,
+S9,Switch,2960-24TT,S9,FastEthernet0/20,unassigned,up,None,None,None,
+S9,Switch,2960-24TT,S9,FastEthernet0/21,unassigned,up,None,None,None,
+S9,Switch,2960-24TT,S9,FastEthernet0/22,unassigned,up,None,None,None,
+S9,Switch,2960-24TT,S9,FastEthernet0/23,unassigned,up,None,None,None,
+S9,Switch,2960-24TT,S9,FastEthernet0/24,unassigned,up,None,None,None,
+S9,Switch,2960-24TT,S9,GigabitEthernet0/1,unassigned,up,R7,GigabitEthernet0/0/1,eStraightThrough,
+S9,Switch,2960-24TT,S9,GigabitEthernet0/2,unassigned,up,None,None,None,
+S9,Switch,2960-24TT,S9,Vlan1,10.10.10.7 255.255.255.240,up,None,None,None,SWITCH_MANAGEMENT
+S10,Switch,2960-24TT,S10,FastEthernet0/1,unassigned,up,PC11,FastEthernet0,eStraightThrough,
+S10,Switch,2960-24TT,S10,FastEthernet0/2,unassigned,up,None,None,None,
+S10,Switch,2960-24TT,S10,FastEthernet0/3,unassigned,up,None,None,None,
+S10,Switch,2960-24TT,S10,FastEthernet0/4,unassigned,up,None,None,None,
+S10,Switch,2960-24TT,S10,FastEthernet0/5,unassigned,up,None,None,None,
+S10,Switch,2960-24TT,S10,FastEthernet0/6,unassigned,up,None,None,None,
+S10,Switch,2960-24TT,S10,FastEthernet0/7,unassigned,up,None,None,None,
+S10,Switch,2960-24TT,S10,FastEthernet0/8,unassigned,up,None,None,None,
+S10,Switch,2960-24TT,S10,FastEthernet0/9,unassigned,up,None,None,None,
+S10,Switch,2960-24TT,S10,FastEthernet0/10,unassigned,up,None,None,None,
+S10,Switch,2960-24TT,S10,FastEthernet0/11,unassigned,up,None,None,None,
+S10,Switch,2960-24TT,S10,FastEthernet0/12,unassigned,up,None,None,None,
+S10,Switch,2960-24TT,S10,FastEthernet0/13,unassigned,up,None,None,None,
+S10,Switch,2960-24TT,S10,FastEthernet0/14,unassigned,up,None,None,None,
+S10,Switch,2960-24TT,S10,FastEthernet0/15,unassigned,up,None,None,None,
+S10,Switch,2960-24TT,S10,FastEthernet0/16,unassigned,up,None,None,None,
+S10,Switch,2960-24TT,S10,FastEthernet0/17,unassigned,up,None,None,None,
+S10,Switch,2960-24TT,S10,FastEthernet0/18,unassigned,up,None,None,None,
+S10,Switch,2960-24TT,S10,FastEthernet0/19,unassigned,up,None,None,None,
+S10,Switch,2960-24TT,S10,FastEthernet0/20,unassigned,up,None,None,None,
+S10,Switch,2960-24TT,S10,FastEthernet0/21,unassigned,up,None,None,None,
+S10,Switch,2960-24TT,S10,FastEthernet0/22,unassigned,up,None,None,None,
+S10,Switch,2960-24TT,S10,FastEthernet0/23,unassigned,up,None,None,None,
+S10,Switch,2960-24TT,S10,FastEthernet0/24,unassigned,up,None,None,None,
+S10,Switch,2960-24TT,S10,GigabitEthernet0/1,unassigned,up,R11,GigabitEthernet0/0/0,eStraightThrough,
+S10,Switch,2960-24TT,S10,GigabitEthernet0/2,unassigned,up,None,None,None,
+S10,Switch,2960-24TT,S10,Vlan1,10.10.10.82 255.255.255.248,up,None,None,None,SWITCH__MANAGEMENT
+SRV-TACACS,Server,Server-PT,PC,FastEthernet0,10.10.10.19 255.255.255.248,up,S4,FastEthernet0/1,eStraightThrough,
+SRV-RADIUS,Server,Server-PT,PC,FastEthernet0,10.10.10.21 255.255.255.248,up,S4,FastEthernet0/2,eStraightThrough,
+SRV-SYSLOG-NTP,Server,Server-PT,PC,FastEthernet0,10.10.10.20 255.255.255.248,up,S4,FastEthernet0/3,eStraightThrough,
+SRV-WEB,Server,Server-PT,PC,FastEthernet0,10.10.10.67 255.255.255.248,up,S7,FastEthernet0/1,eStraightThrough,
+ASA,ASA,5506-X,ciscoasa,GigabitEthernet1/1,10.10.10.57 255.255.255.248,up,S12,GigabitEthernet0/1,eStraightThrough,
+ASA,ASA,5506-X,ciscoasa,GigabitEthernet1/2,10.10.10.49 255.255.255.248,up,S13,GigabitEthernet0/1,eStraightThrough,
+ASA,ASA,5506-X,ciscoasa,GigabitEthernet1/3,10.10.10.154 255.255.255.252,up,R9,GigabitEthernet0/0/1,eStraightThrough,
+ASA,ASA,5506-X,ciscoasa,GigabitEthernet1/4,unassigned,admin-down,None,None,None,
+ASA,ASA,5506-X,ciscoasa,GigabitEthernet1/5,unassigned,admin-down,None,None,None,
+ASA,ASA,5506-X,ciscoasa,GigabitEthernet1/6,unassigned,admin-down,None,None,None,
+ASA,ASA,5506-X,ciscoasa,GigabitEthernet1/7,unassigned,admin-down,None,None,None,
+ASA,ASA,5506-X,ciscoasa,GigabitEthernet1/8,unassigned,admin-down,None,None,None,
+ASA,ASA,5506-X,ciscoasa,Management1/1,unassigned,admin-down,None,None,None,
+S12,Switch,2960-24TT,S12,FastEthernet0/1,unassigned,up,None,None,None,
+S12,Switch,2960-24TT,S12,FastEthernet0/2,unassigned,up,None,None,None,
+S12,Switch,2960-24TT,S12,FastEthernet0/3,unassigned,up,None,None,None,
+S12,Switch,2960-24TT,S12,FastEthernet0/4,unassigned,up,None,None,None,
+S12,Switch,2960-24TT,S12,FastEthernet0/5,unassigned,up,None,None,None,
+S12,Switch,2960-24TT,S12,FastEthernet0/6,unassigned,up,None,None,None,
+S12,Switch,2960-24TT,S12,FastEthernet0/7,unassigned,up,None,None,None,
+S12,Switch,2960-24TT,S12,FastEthernet0/8,unassigned,up,None,None,None,
+S12,Switch,2960-24TT,S12,FastEthernet0/9,unassigned,up,None,None,None,
+S12,Switch,2960-24TT,S12,FastEthernet0/10,unassigned,up,None,None,None,
+S12,Switch,2960-24TT,S12,FastEthernet0/11,unassigned,up,None,None,None,
+S12,Switch,2960-24TT,S12,FastEthernet0/12,unassigned,up,None,None,None,
+S12,Switch,2960-24TT,S12,FastEthernet0/13,unassigned,up,None,None,None,
+S12,Switch,2960-24TT,S12,FastEthernet0/14,unassigned,up,None,None,None,
+S12,Switch,2960-24TT,S12,FastEthernet0/15,unassigned,up,None,None,None,
+S12,Switch,2960-24TT,S12,FastEthernet0/16,unassigned,up,None,None,None,
+S12,Switch,2960-24TT,S12,FastEthernet0/17,unassigned,up,None,None,None,
+S12,Switch,2960-24TT,S12,FastEthernet0/18,unassigned,up,None,None,None,
+S12,Switch,2960-24TT,S12,FastEthernet0/19,unassigned,up,None,None,None,
+S12,Switch,2960-24TT,S12,FastEthernet0/20,unassigned,up,None,None,None,
+S12,Switch,2960-24TT,S12,FastEthernet0/21,unassigned,up,None,None,None,
+S12,Switch,2960-24TT,S12,FastEthernet0/22,unassigned,up,None,None,None,
+S12,Switch,2960-24TT,S12,FastEthernet0/23,unassigned,up,None,None,None,
+S12,Switch,2960-24TT,S12,FastEthernet0/24,unassigned,up,PC12,FastEthernet0,eStraightThrough,
+S12,Switch,2960-24TT,S12,GigabitEthernet0/1,unassigned,up,ASA,GigabitEthernet1/1,eStraightThrough,
+S12,Switch,2960-24TT,S12,GigabitEthernet0/2,unassigned,up,None,None,None,
+S12,Switch,2960-24TT,S12,Vlan1,10.10.10.58 255.255.255.248,up,None,None,None,SWITCH_MANAGEMENT
+S13,Switch,2960-24TT,S13,FastEthernet0/1,unassigned,up,None,None,None,
+S13,Switch,2960-24TT,S13,FastEthernet0/2,unassigned,up,None,None,None,
+S13,Switch,2960-24TT,S13,FastEthernet0/3,unassigned,up,None,None,None,
+S13,Switch,2960-24TT,S13,FastEthernet0/4,unassigned,up,None,None,None,
+S13,Switch,2960-24TT,S13,FastEthernet0/5,unassigned,up,None,None,None,
+S13,Switch,2960-24TT,S13,FastEthernet0/6,unassigned,up,None,None,None,
+S13,Switch,2960-24TT,S13,FastEthernet0/7,unassigned,up,None,None,None,
+S13,Switch,2960-24TT,S13,FastEthernet0/8,unassigned,up,None,None,None,
+S13,Switch,2960-24TT,S13,FastEthernet0/9,unassigned,up,None,None,None,
+S13,Switch,2960-24TT,S13,FastEthernet0/10,unassigned,up,None,None,None,
+S13,Switch,2960-24TT,S13,FastEthernet0/11,unassigned,up,None,None,None,
+S13,Switch,2960-24TT,S13,FastEthernet0/12,unassigned,up,None,None,None,
+S13,Switch,2960-24TT,S13,FastEthernet0/13,unassigned,up,None,None,None,
+S13,Switch,2960-24TT,S13,FastEthernet0/14,unassigned,up,None,None,None,
+S13,Switch,2960-24TT,S13,FastEthernet0/15,unassigned,up,None,None,None,
+S13,Switch,2960-24TT,S13,FastEthernet0/16,unassigned,up,None,None,None,
+S13,Switch,2960-24TT,S13,FastEthernet0/17,unassigned,up,None,None,None,
+S13,Switch,2960-24TT,S13,FastEthernet0/18,unassigned,up,None,None,None,
+S13,Switch,2960-24TT,S13,FastEthernet0/19,unassigned,up,None,None,None,
+S13,Switch,2960-24TT,S13,FastEthernet0/20,unassigned,up,None,None,None,
+S13,Switch,2960-24TT,S13,FastEthernet0/21,unassigned,up,None,None,None,
+S13,Switch,2960-24TT,S13,FastEthernet0/22,unassigned,up,None,None,None,
+S13,Switch,2960-24TT,S13,FastEthernet0/23,unassigned,up,SRV-ASA-DMZ,FastEthernet0,eStraightThrough,
+S13,Switch,2960-24TT,S13,FastEthernet0/24,unassigned,up,None,None,None,
+S13,Switch,2960-24TT,S13,GigabitEthernet0/1,unassigned,up,ASA,GigabitEthernet1/2,eStraightThrough,
+S13,Switch,2960-24TT,S13,GigabitEthernet0/2,unassigned,up,None,None,None,
+S13,Switch,2960-24TT,S13,Vlan1,10.10.10.50 255.255.255.248,up,None,None,None,SWITCH_MANAGEMENT
+PC12,Pc,PC-PT,PC,FastEthernet0,10.10.10.59 255.255.255.248,up,S12,FastEthernet0/24,eStraightThrough,
+SRV-ASA-DMZ,Server,Server-PT,PC,FastEthernet0,10.10.10.51 255.255.255.248,up,S13,FastEthernet0/23,eStraightThrough,
