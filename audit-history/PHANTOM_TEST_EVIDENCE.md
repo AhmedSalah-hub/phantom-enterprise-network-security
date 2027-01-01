@@ -1,0 +1,34 @@
+# PHANTOM NETWORK — TEST EVIDENCE LOG
+
+This file distinguishes **what is directly verified in `PRO-R16- PROJECT-2026.pkt`** (configs, XML states, and `COMMAND_LOGS` entries) from **runtime outputs not persisted in static `.pkt` XML** (`PARTIALLY VERIFIED` / `NOT VERIFIED`). No command outputs were invented.
+
+---
+
+## 1. Evidence Observed in `.pkt` `COMMAND_LOGS` & Saved State
+
+| Domain | Devices Inspected | Observed Commands / Timestamps in `.pkt` | Static Config / State Verified | Live Runtime Result Status | Associated Findings |
+|---|---|---|---|---|---|
+| **OSPF Neighbors & Routing** | `R1`–`R12` | `show ip ospf neighbor` across `R1`–`R12` (`Dec 25 05:27–05:33`); pasted FULL neighbor tables logged on `R7` (`8.8.8.8`), `R9` (5 neighbors: `5.5.5.5`, `10.10.10.10`, `3.3.3.3`, `4.4.4.4`, `8.8.8.8`), `R10` (4 neighbors: `1.1.1.1`, `12.12.12.12`, `2.2.2.2`, `9.9.9.9`) | All 12 routers: `router ospf 1`, Area `0`, matching MD5 key 1 (`[REDACTED]`), matching DCE `clock rate 2000000` on all 11 serial links | **PARTIALLY VERIFIED** — Pasted FULL states seen for `R7`/`R9`/`R10`; full `show ip route` tables across `R1`–`R12` not saved in static `.pkt` XML | `F-013`, `F-023` |
+| **IPsec VPN (`R2` ↔ `R11`)** | `R2`, `R11` | `ping 10.10.10.83`, `show crypto isakmp sa`, `show crypto ipsec sa` (`Dec 25 05:34–05:36`) | Symmetric IKEv1 Policy 10, matching PSK (`[REDACTED]`), `VPN-SET` (`esp-aes 128 esp-sha-hmac`), mirror `VPN-TRAFFIC` ACLs on `Se0/1/0` | **PARTIALLY VERIFIED** — Configs verified; live `QM_IDLE` and ESP encaps/decaps/error counters require live CLI capture (`1` initial send error on `R2` post-reload is normal) | `F-021`, `F-023` |
+| **R1 CLI Views** | `R1` | `enable view VIEW_MONITOR`, `enable view VIEW_NETWORK`, `enable view VIEW_SECURITY`, `show parser view` (`Dec 22 01:47–02:01`, `Dec 25 02:14–02:18`) | All 3 `parser view` blocks present with `[REDACTED]` secrets and `aaa new-model` | **PARTIALLY VERIFIED** — View commands entered; command rejection/authorization outputs not persisted in `.pkt` | `F-003`, `F-023` |
+| **R3 AAA & Syslog** | `R3`, `SRV-TACACS`, `SRV-RADIUS`, `SRV-SYSLOG-NTP` | `ping 10.10.10.19/20/21`, `show running-config \| section aaa`, `show running-config \| include logging` (`Dec 24 15:43–16:01`) | `NETWORK-AAA` (`tacacs+` → `radius` → `local`), `logging 10.10.10.20`, `ACS_SERVER ENABLED=1` & `SYSLOG_SERVER ENABLED=1` with matching client/keys (`[REDACTED]`) | **PARTIALLY VERIFIED** — Configs match; live Telnet/SSH login & Syslog GUI message delivery require live capture; `R3` has unsaved diff (`running != startup`) | `F-002`, `F-023` |
+| **R3 NTP & Auth** | `R3`, `SRV-SYSLOG-NTP` | `show ntp status`, `show ntp associations [detail]`, `no ntp authenticate` (`Dec 24 15:43–16:01`, `Dec 25 03:11–03:13`) | `R3` has `ntp server 10.10.10.20` (no `ntp authenticate`/`key`/`trusted-key`); `SRV-SYSLOG-NTP` has `ENABLED_SERVER_AUTHENTICATE=0` | **FAILED** — Prior testing confirmed unsynchronized clock; auth disabled on both sides | `F-006` |
+| **R4 & R7 IPS** | `R4`, `R7` | `show ip ips configuration`, `show ip ips signatures count`, `ip ips signature-definition` (`Dec 25 00:10`, `03:06–03:14`) | `sigdef-default.xml` & `sigdef-category.xml` empty on flash; `SIG_IPSPROCESS` has only `SIG_ID 2004` (`ENABLED=0`) | **SIMULATOR LIMITATION** — 0 active signatures available in PT ISR4321 | `F-015` |
+| **R6 ZPF** | `R6`, `PC5`, `SRV-WEB` | `show zone security`, `show zone-pair security`, `show policy-map type inspect ...` (`Dec 24 16:35–17:02`) | Zones `IN`, `OUT`, `DMZ` and zone-pairs `ZP-IN-TO-OUT`, `ZP-OUT-TO-DMZ`, `ZP-IN-TO-DMZ` match design spec | **PARTIALLY VERIFIED** — Static policy verified; PC5 HTTP GUI & DMZ-to-Inside ICMP block counters not saved in `.pkt` | `F-001`, `F-023` |
+| **R7 ACL & IPv6** | `R7`, `PC6`–`PC10`, `S9` | `show access-lists R7-LAN-POLICY`, `show ip interface Gi0/0/1`, `show ipv6 interface brief` (`Dec 25 00:06`, `03:14`) | `R7-LAN-POLICY` active `in` on `Gi0/0/1`; `2001:DB8:7:1::1/64` on `R7 Gi0/0/1`; `::2–::6/64` on `PC6–PC10`; **no IPv6 ACL** and **no `Se0/1/0` ACL** | **PARTIALLY VERIFIED** — Static config verified; ACL hit counters & IPv6 pings not saved in `.pkt` | `F-004`, `F-005`, `F-012`, `F-016`, `F-022` |
+| **ASA Firewall** | `ASA`, `R9`, `R8`, `PC12`, `SRV-ASA-DMZ` | `show access-list CORE-TO-DMZ`, `show route`, `ping 10.10.10.50/51/58/59` (`Dec 25 04:19–04:39`, `05:41–05:42`) | `inside/dmz/outside` IPs, default route `.153`, `CORE-TO-DMZ` (`outside in`), `inspect icmp`, unattached `OUTSIDE-TO-DMZ` | **PARTIALLY VERIFIED** — Config verified; PC0 HTTP/HTTPS hits & non-HTTP service tests not saved in `.pkt` | `F-010`, `F-019`, `F-023` |
+| **L2 Switching (`S1`–`S13`)** | `S1`, `S2`, `S6`, `S12`, `S13` | `show interfaces trunk`, `show vlan brief`, `show spanning-tree vlan 10/20/30/99`, `show ip dhcp snooping [binding]`, `show port-security ...` (`Dec 25 00:48–05:26`) | `S1/S2/S6` VLANs, trunks, snooping, sticky MACs (`PC3`, `PC4`, `PC12`, `SRV-ASA-DMZ`) verified in running-config; **DAI missing**; `S3–S5, S7–S13` ports active in VLAN 1 | **PARTIALLY VERIFIED** — Configs verified; live STP blocked port (`S2 Fa0/1`), `0` DHCP bindings (static hosts), and SSH logins require live CLI capture | `F-007`, `F-008`, `F-014`, `F-018` |
+
+---
+
+## 2. Safe Verification Commands to Capture Before Submission
+
+Run these **read-only** commands in Packet Tracer and save outputs to complete the evidence package:
+- **OSPF & Routing (`R1`–`R12`):** `show ip ospf neighbor`, `show ip route`, `show ip ospf interface brief`
+- **VPN (`R2`, `R11`):** `ping 10.10.10.83` (from `PC1` at `10.10.10.35`), then `show crypto isakmp sa`, `show crypto ipsec sa` on both `R2` and `R11` (confirm `send errors` does not grow beyond `1`)
+- **R1 Views (`R1`):** `enable view VIEW_MONITOR`, `show ip interface brief`, `configure terminal` (expect denied); `enable view VIEW_NETWORK`, `configure terminal`, `show access-lists` (expect denied); `enable view VIEW_SECURITY`, `show access-lists`
+- **R3 AAA/Syslog/NTP:** `show ntp status`, `show ntp associations detail`; test SSH/console auth against `SRV-TACACS` & `SRV-RADIUS`; inspect `SRV-SYSLOG-NTP` → Services → Syslog
+- **R6 ZPF (`R6`):** `show policy-map type inspect zone-pair` (after PC5 HTTP/HTTPS and PC9 HTTP tests to `10.10.10.67`)
+- **R7 ACL & IPv6 (`R7`, `PC6`, `PC9`):** `show access-lists R7-LAN-POLICY`, `show ipv6 interface GigabitEthernet0/0/1`, `show ipv6 access-list`; on `PC6`/`PC9`: `ping 2001:DB8:7:1::1`, `ping 10.10.10.161`, HTTP test to `10.10.10.67`
+- **ASA (`ASA`):** `show route`, `show access-list CORE-TO-DMZ`, `show service-policy`, `show xlate` (after PC0 HTTP/HTTPS & ping tests to `10.10.10.51`)
+- **Switches (`S1`, `S2`, `S6`, `S12`, `S13`):** `show spanning-tree`, `show interfaces trunk`, `show port-security address`, `show ip arp inspection`, `show ip dhcp snooping`
