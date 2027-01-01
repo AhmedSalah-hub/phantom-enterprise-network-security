@@ -1,0 +1,20 @@
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temp & backup files
+*.tmp
+*.bak
+*.log
+~$*
+
+# Packet Tracer temporary files
+*.pkt.bak
+*.pka.bak
